@@ -1,0 +1,12 @@
+{
+  "name": "@plotlab/core-services",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "dev": "tsx watch src/server.ts"
+  }
+}

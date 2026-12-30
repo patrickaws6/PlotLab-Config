@@ -1,0 +1,7 @@
+{
+  "name": "@plotlab/property-indexer",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "main": "src/index.mjs"
+}

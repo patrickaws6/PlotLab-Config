@@ -1,0 +1,9 @@
+@import "tailwindcss/utilities";
+
+body{max-width:980px;margin:auto;padding:4vw;background:#f3f6f2;color:#163a36;font:16px system-ui}
+header,section,article{padding:22px;border-radius:16px;background:white;margin:12px 0}
+header{background:#103f3c;color:white}h1{font-size:36px;margin:0}a{color:#adeace}
+input,button,select{padding:10px;margin:4px;border:1px solid #bbcfc6;border-radius:7px;font:inherit;max-width:90%}
+button{background:#126554;color:white;cursor:pointer}button:hover{background:#16413b}
+#rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:12px}
+#msg{color:#962b10;position:sticky;top:0;background:#fff2de}small{color:#38715e}

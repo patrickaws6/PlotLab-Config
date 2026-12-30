@@ -1,0 +1,1 @@
+export function up(db){for(const row of db.rows)row.audience??='all';db.version=2}

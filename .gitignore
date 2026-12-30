@@ -1,0 +1,16 @@
+dist/
+node_modules/
+data/
+.env*
+cdk.out/
+*.pem
+*.log
+.venv/
+__pycache__/
+preview.mp4
+cdk.context.json
+
+.svelte-kit/
+
+build/
+!.env.example

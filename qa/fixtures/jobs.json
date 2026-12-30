@@ -1,0 +1,10 @@
+{
+ "accounts":[{"id":"user01","active":true,"newsletter":true,"complete":false,"deactivateAt":"2020-01-01"}],
+ "users":{"brand":{"plan":"plus","credits":10,"expires":1000}},
+ "rows":[{"kind":"property","id":1,"status":"live","title":"Garden House","city":"Goa","price":500},{"id":2,"kind":"demand","status":"live","title":"Office","city":"Pune","price":200,"expiresAt":"2020-01-01"}],
+ "payments":{"settled":"brand"},
+ "orders":[{"id":"settled","paid":true},{"id":"missing","paid":true}],
+ "events":[{"type":"error","target":"admin"},{"type":"enquiry","target":"brand","id":1,"deadline":"2020-01-01"}],
+ "jobs":[{"name":"demo","exitCode":1}],
+ "uploads":[{"key":"incoming/image/test.jpg","processed":false}]
+}

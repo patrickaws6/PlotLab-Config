@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "price",
+    "kind",
+    "city"
+  ],
+  "properties": {
+    "price": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}
